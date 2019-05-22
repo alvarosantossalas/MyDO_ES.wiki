@@ -28,4 +28,6 @@ Simplemente tendríamos que eliminar el atributo del usuario que queremos que sa
 <h1>Time Out de HttpSession</h1>
 
 Para configurar el timeout de la sesión de nuestra aplicación hay que configurar el descriptor de despliegue de la misma (**/WEB-INF/web.xml**). Hay que añadir las siguientes lineas: <br>
-`<session-config> <br> <session-timeout>10</session-timeout> <br> </session>`
+`<session-config>` <br> 
+`<session-timeout>10</session-timeout>` <br> 
+`</session>`
