@@ -3,4 +3,4 @@
 1. Crear un usuario con los campos username y password
 2. Crear un servlet como por ejemplo: login.java
 3. En ese servlet se recogen los valores de los inputs del formulario, esto lo haremos con:
-'request.getParameter('nombreDelParametro');`
+`request.getParameter('nombreDelParametro');`
