@@ -4,3 +4,5 @@
 2. Crear un servlet como por ejemplo: login.java
 3. En ese servlet se recogen los valores de los inputs del formulario, esto lo haremos con:
 `request.getParameter('nombreDelParametro');`
+4. Para comprobar que el usuario existe haremos uso de dos comprobaciones:
+      dnklsnldsadassd
