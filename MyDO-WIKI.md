@@ -24,4 +24,5 @@ Simplemente tendríamos que eliminar el atributo del usuario que queremos que sa
 
 ***
 
-<h1></h1>
+<a name="part2"></a>
+<h1>Time Out de HttpSession</h1>
