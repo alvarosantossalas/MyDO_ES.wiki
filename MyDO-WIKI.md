@@ -23,3 +23,5 @@ Simplemente tendríamos que eliminar el atributo del usuario que queremos que sa
 `session.removeAttribute("clave");` <br>
 
 ***
+
+<h1></h1>
