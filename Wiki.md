@@ -6,6 +6,6 @@
 `request.getParameter('nombreDelParametro');`
 4. Para comprobar que el usuario existe haremos uso de dos comprobaciones: <br>
 4.1. Comprobación de nombre de usuario <br>
-A través del dao del usuario comprobaremos si hay algún nombre de usuario dentro de la base de datos que estamos utilizando que coincida con el que el usuario ha introducido.
+A través del dao del usuario comprobaremos si hay algún nombre de usuario dentro de la base de datos que estamos utilizando que coincida con el que el usuario ha introducido. <br>
 4.2. Comprobación de contraseña de usuario
 Si el paso 4.1 devuelve **true** pasaremos a comprobar nuevamente ayudandonos del dao haciendo una consulta que pregunte a nuestra base de datos si para ese usuario, su contraseña es la que el usuario ha introducido. Si es así, el usuario entrará en la aplicación. Si no, significará que el usuario existe pero que su contraseña no coincide con la introducida, por tanto sabremos que es un error en la contraseña y podemos facilitarle esta información al usuario.
