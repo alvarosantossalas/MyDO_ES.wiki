@@ -1,9 +1,9 @@
 <h1> Control de sesión de usuarios a través de HttpSession </h1>
 
-**1. Crear un usuario con los campos username y password**
-**2. Crear un servlet como por ejemplo**: login.java
+**1. Crear un usuario con los campos username y password** <br>
+**2. Crear un servlet como por ejemplo**: login.java <br>
 **3. En ese servlet se recogen los valores de los inputs del formulario**, esto lo haremos con:
-`request.getParameter('nombreDelParametro');`
+`request.getParameter('nombreDelParametro');` <br>
 **4. Para comprobar que el usuario existe haremos uso de dos comprobaciones**: <br>
 **4.1. Comprobación de nombre de usuario** <br>
 A través del dao del usuario comprobaremos si hay algún nombre de usuario dentro de la base de datos que estamos utilizando que coincida con el que el usuario ha introducido. <br>
