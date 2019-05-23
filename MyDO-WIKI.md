@@ -52,7 +52,7 @@ El color seleccionado para estas tareas es **verde**, identificando así que est
 
 ***
 
-<a name="part3"></a>
+<a name="part4"></a>
 <h1>Conexión con la base de datos</h1>
 
 La base de datos de MyDO hace uso de MySQL dentro de un servidor local. <br>
@@ -63,7 +63,7 @@ La base de datos de MyDO hace uso de MySQL dentro de un servidor local. <br>
 
 ***
 
-<a name="part4"></a>
+<a name="part5"></a>
 <h1>Queries interesantes</h1>
 
 **1. Lista todos nombres de los proyectos a los que pertenece un usuario** <br>
@@ -71,7 +71,7 @@ La base de datos de MyDO hace uso de MySQL dentro de un servidor local. <br>
 
 ***
 
-<a name="part5"></a>
+<a name="part6"></a>
 <h1> Encriptado de contraseñas </h1>
 
 En primer lugar necesitamos descargar <a href="http://www.qualityinfosolutions.com/download/commons-codec-1.9.jar">**commons-codec-1.12.jar**</a> <br>
