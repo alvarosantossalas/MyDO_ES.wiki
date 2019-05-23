@@ -70,3 +70,10 @@ La base de datos de MyDO hace uso de MySQL dentro de un servidor local. <br>
 `SELECT _name FROM tfg_project WHERE _id_project IN (SELECT _id_project FROM tfg_tasks_in_projects WHERE _id_team IN (SELECT _id_team FROM tfg_members_team WHERE _id_user = ?))`
 
 ***
+
+<a name="part5"></a>
+<h1> Encriptado de contraseñas </h1>
+
+<a href="http://www.qualityinfosolutions.com/download/commons-codec-1.9.jar">**Descargar Jar Commons Codec**</a>
+http://www.qualityinfosolutions.com/download/commons-codec-1.9.jar
+**https://github.com/alvarosantossalas/MyDO_ES/blob/master/MyDO_ES/src/com/mydo/utilities/SecurityPassword.java
