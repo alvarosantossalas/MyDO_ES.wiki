@@ -85,3 +85,5 @@ Librerías utilizadas: <br>
 `javax.crypto.spec.SecretKeySpec` <br>
 `org.apache.commons.codec.binary.Base64` <br>
 <a href="https://github.com/alvarosantossalas/MyDO_ES/blob/master/MyDO_ES/src/com/mydo/utilities/SecurityPassword.java">**Ver métodos aquí**</a>
+
+***
