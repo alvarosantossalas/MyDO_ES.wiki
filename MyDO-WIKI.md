@@ -34,3 +34,18 @@ Para configurar el timeout de la sesión de nuestra aplicación hay que configur
 En este caso establecemos el tiempo de timeout a 10 minutos.
 
 ***
+
+<a name="part3"></a>
+<h1>Tipos de tareas</h1>
+
+Dentro de MyDO existirán varios tipos de tareas identificadas por colores. Esto se ha desarrollado así para que el usuario final que está usando MyDO identifique sus tareas con un simple vistazo.
+**1. (Primary) Tarea en la que se está trabajando actualmente** <br>
+El color seleccionado para estas tareas es **gris claro**, identificando así que es de **prioridad baja**. <br>
+**2. (Secondary) Tarea en la que se está trabajando actualmente** <br>
+El color seleccionado para estas tareas es **azul claro**, identificando así que es de **prioridad media/normal**. <br>
+**3. (Warning) Tarea en la que se está trabajando actualmente** <br>
+El color seleccionado para estas tareas es **amarillo**, identificando así que es de **prioridad alta**. <br>
+**4. (Danger) Tarea que se ha rechazado o que ha sido abortada** <br>
+El color seleccionado para estas tareas es **rojo**, identificando así que su categoría es **rechazada/abortada**. <br>
+**5. (Success) Tarea que se ha finalizado** <br>
+El color seleccionado para estas tareas es **verde**, identificando así que está **completada/finalizada**.
