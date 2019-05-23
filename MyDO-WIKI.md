@@ -66,7 +66,7 @@ La base de datos de MyDO hace uso de MySQL dentro de un servidor local. <br>
 <a name="part4"></a>
 <h1>Queries interesantes</h1>
 
-**1. Lista todos los proyectos de un usuario** <br>
+**1. Lista todos nombres de los proyectos a los que pertenece un usuario** <br>
 `SELECT _name FROM tfg_project WHERE _id_project IN (SELECT _id_project FROM tfg_tasks_in_projects WHERE _id_team IN (SELECT _id_team FROM tfg_members_team WHERE _id_user = ?))`
 
 ***
