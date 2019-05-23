@@ -49,3 +49,5 @@ El color seleccionado para estas tareas es **amarillo**, identificando así que 
 El color seleccionado para estas tareas es **rojo**, identificando así que su categoría es **rechazada/abortada**. <br>
 **5. (Success) Tarea que se ha finalizado** <br>
 El color seleccionado para estas tareas es **verde**, identificando así que está **completada/finalizada**.
+
+***
