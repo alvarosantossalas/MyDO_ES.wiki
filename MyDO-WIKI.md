@@ -74,6 +74,7 @@ La base de datos de MyDO hace uso de MySQL dentro de un servidor local. <br>
 <a name="part5"></a>
 <h1> Encriptado de contraseñas </h1>
 
-<a href="http://www.qualityinfosolutions.com/download/commons-codec-1.9.jar">**Descargar Jar Commons Codec**</a>
+En primer lugar necesitamos descargar <a href="http://www.qualityinfosolutions.com/download/commons-codec-1.9.jar">**Jar Commons Codec**</a> <br>
+
 http://www.qualityinfosolutions.com/download/commons-codec-1.9.jar
-**https://github.com/alvarosantossalas/MyDO_ES/blob/master/MyDO_ES/src/com/mydo/utilities/SecurityPassword.java
+https://github.com/alvarosantossalas/MyDO_ES/blob/master/MyDO_ES/src/com/mydo/utilities/SecurityPassword.java
