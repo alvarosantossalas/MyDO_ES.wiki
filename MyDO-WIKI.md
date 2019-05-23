@@ -51,3 +51,14 @@ El color seleccionado para estas tareas es **rojo**, identificando así que su c
 El color seleccionado para estas tareas es **verde**, identificando así que está **completada/finalizada**.
 
 ***
+
+<a name="part3"></a>
+<h1>Conexión con la base de datos</h1>
+
+La base de datos de MyDO hace uso de MySQL dentro de un servidor local. <br>
+* Nombre de la base de datos: **MyDO_Application** <br>
+* Puerto: **3306** <br>
+* Usuario: **root** <br>
+* Password: **""** <br>
+
+***
