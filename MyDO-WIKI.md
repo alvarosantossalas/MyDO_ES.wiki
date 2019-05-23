@@ -38,7 +38,7 @@ En este caso establecemos el tiempo de timeout a 10 minutos.
 <a name="part3"></a>
 <h1>Tipos de tareas</h1>
 
-Dentro de MyDO existirán varios tipos de tareas identificadas por colores. Esto se ha desarrollado así para que el usuario final que está usando MyDO identifique sus tareas con un simple vistazo.
+Dentro de MyDO existirán varios tipos de tareas identificadas por colores. Esto se ha desarrollado así para que el usuario final que está usando MyDO identifique sus tareas con un simple vistazo. <br>
 **1. (Primary) Tarea en la que se está trabajando actualmente** <br>
 El color seleccionado para estas tareas es **gris claro**, identificando así que es de **prioridad baja**. <br>
 **2. (Secondary) Tarea en la que se está trabajando actualmente** <br>
