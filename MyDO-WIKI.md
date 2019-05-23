@@ -75,6 +75,13 @@ La base de datos de MyDO hace uso de MySQL dentro de un servidor local. <br>
 <h1> Encriptado de contraseñas </h1>
 
 En primer lugar necesitamos descargar <a href="http://www.qualityinfosolutions.com/download/commons-codec-1.9.jar">**commons-codec-1.12.jar**</a> <br>
+Los métodos de encriptación y desencriptación contienen una llave escrita en duro "qualityinfosolutions" que es la que nos permite encriptar y luego desencriptar nuestros datos, si las llaves no coinciden no se podrá utilizar ambos métodos por lo que es recomendable manejar esta llave como una **variable global**. <br>
 
-http://www.qualityinfosolutions.com/download/commons-codec-1.9.jar
-https://github.com/alvarosantossalas/MyDO_ES/blob/master/MyDO_ES/src/com/mydo/utilities/SecurityPassword.java
+Librerías utilizadas: <br>
+`java.security.MessageDigest` <br>
+`java.util.Arrays` <br>
+`javax.crypto.Cipher` <br>
+`javax.crypto.SecretKey` <br>
+`javax.crypto.spec.SecretKeySpec` <br>
+`org.apache.commons.codec.binary.Base64` <br>
+<a href="https://github.com/alvarosantossalas/MyDO_ES/blob/master/MyDO_ES/src/com/mydo/utilities/SecurityPassword.java">**Ver métodos aquí**</a>
