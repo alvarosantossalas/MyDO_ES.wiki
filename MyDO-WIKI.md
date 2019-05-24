@@ -14,7 +14,7 @@ Si el paso 4.1 devuelve **true** pasaremos a comprobar nuevamente ayudandonos de
 `HttpSession session = request.getSession();` <br>
 y colocamos las variables en la sesión <br>
 `session.setAttribute("clave", valor);` <br>
-**6. Recoger la variable en jsp para determinar controlar la sesión del usuario** <br>
+**6. Recoger la variable en jsp para determinar y controlar la sesión del usuario** <br>
 `session = request.getSession();` <br>
 `Usuario us = (Usuario) session.getAttribute("clave");` <br>
 Al recoger el parámetro de sesión debemos castearlo siempre ya que por defecto es un Object. <br>
