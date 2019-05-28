@@ -93,4 +93,5 @@ Librerías utilizadas: <br>
 
 <a name="part7"></a>
 <h1> Estructura de la base de datos </h1>
+![Tablas MySQL](file:///C:/Users/alvaro.santos/Desktop/Diagrama%20MySQL.png)
 Para visitar toda las tablas y la estructura de la base de datos <a href="https://github.com/alvarosantossalas/MyDO_ES/blob/master/MyDO_ES/MySQL/Queries">haz click aquí</a>
