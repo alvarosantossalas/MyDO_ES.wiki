@@ -91,14 +91,3 @@ Librerías utilizadas: <br>
 
 ***
 
-<a name="part7"></a>
-<h1> Establecer Timeout de sesión </h1>
-
-Para cambiar el tiempo de timeout de sesión en Tomcat se necesita especificar con el parámetro **session-timeout** en el archivo web.xml que está bajo el directorio WEB-INF de nuestra aplicación. Cabe decir que la mayor parte de los servidores de aplicaciones web soportan este parámetro también. <br>
-Este parámetro se especifica en minutos <br>
-` <session-config> ` <br>
-` <session-timeout>10</session-timeout> ` <br>
-` </session-config> `
-
-***
-
