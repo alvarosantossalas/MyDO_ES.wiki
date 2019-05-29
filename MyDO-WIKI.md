@@ -1,6 +1,6 @@
 <h1>Espacio de trabajo</h1>
 <li><a href="https://download.springsource.com/release/STS4/4.2.2.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.2.RELEASE-e4.11.0-win32.win32.x86_64.zip">SpringToolSuite4</a></li>
-
+<input type="text" placeholder="Introduce tu nombre...">
 ***
 
 <a name="part1"></a>
